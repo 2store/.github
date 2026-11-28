@@ -8,7 +8,7 @@ This organization hosts the full platform as a spec-first, event-driven microser
 
 | Area | Repositories |
 |---|---|
-| **Workspace** | [`2store`](https://github.com/2store/2store) — repo-of-repos: specifications, business policies, architecture docs, roadmap, overnight automation |
+| **Workspace** | [`2store`](https://github.com/2store/2store) — repo-of-repos: specifications, business policies, architecture docs, roadmap, and local verification tooling |
 | **Domain services** | `identity-service` · `catalog-service` · `commerce-service` · `payments-service` · `fulfillment-service` · `search-service` · `trust-service` · `notification-service` |
 | **Edge** | `api-gateway` — the reactive public edge: JWT/JWKS auth, routing, rate limits |
 | **Frontends** | `web-client` (storefront) · `web-admin` (operations console) |
@@ -23,7 +23,11 @@ This organization hosts the full platform as a spec-first, event-driven microser
 
 ## Contributing
 
-Day-to-day work happens on the `develop` branch of each repository. Start at the
-[workspace README](https://github.com/2store/2store) — it links the roadmap, the document
-authority order, and the agent guides (`AGENTS.md`) that every contributor, human or AI,
-is expected to follow.
+Day-to-day work happens on the `develop` branch of each repository. Verification is
+local-first: backend and frontend test suites run on the developer machine, and pull
+requests carry that evidence. GitHub workflow definitions remain in the repositories as
+reference automation, but are currently disabled at the organization level.
+
+Start at the [workspace README](https://github.com/2store/2store) — it links the roadmap,
+the document authority order, the operations guides, and the agent guides (`AGENTS.md`)
+that every contributor, human or AI, is expected to follow.
